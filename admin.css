@@ -2,3 +2,5 @@
 #thumbmsg{display:block;color:#c58a42;font-size:12px;margin:-8px 0 16px;line-height:1.5}
 
 #thumbpreview{display:flex;align-items:center;gap:14px;margin:12px 0 20px;padding:10px;border:1px solid #444;background:#080808}#thumbpreview[hidden]{display:none}#thumbpreview img{width:150px;aspect-ratio:16/9;object-fit:cover;background:#222}#thumbpreview span{font:10px monospace;color:#c58a42;letter-spacing:1px}
+
+.dash-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.dash-actions button{margin:0}#password-form h2{margin:0 0 18px;font-size:18px;letter-spacing:1px}#password-form[hidden]{display:none}#password-msg{line-height:1.5}
